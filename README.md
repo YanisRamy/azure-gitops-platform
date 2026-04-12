@@ -47,25 +47,25 @@ Chaos Mesh simulates real failures: pod kill, network latency injection. Kuberne
 
 ## Screenshots
 
-### Grafana — AKS Cluster Metrics
+### Grafana  AKS Cluster Metrics
 ![Grafana Cluster Metrics](docs/screenshots/01-grafana-cluster-metrics.png)
 
-### Grafana — Loki Live Logs
+### Grafana  Loki Live Logs
 ![Grafana Loki Logs](docs/screenshots/02-grafana-loki-logs.png)
 
-### ArgoCD — Application Healthy
+### ArgoCD  Application Healthy
 ![ArgoCD Healthy](docs/screenshots/03-argocd-healthy.png)
 
-### GitHub Actions — CI/CD Pipeline
+### GitHub Actions  CI/CD Pipeline
 ![GitHub Actions Pipeline](docs/screenshots/04-github-actions-pipeline.png)
 
 ### Deployed Application
 ![App Custom Page](docs/screenshots/05-app-custom-page.png)
 
-### Chaos Engineering — Pod Kill
+### Chaos Engineering  Pod Kill
 ![Chaos Pod Kill](docs/screenshots/06-chaos-pod-kill.png)
 
-### Chaos Engineering — Network Latency
+### Chaos Engineering  Network Latency
 ![Chaos Network Latency](docs/screenshots/07-chaos-network-latency.png)
 
 ## Getting Started
