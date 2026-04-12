@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: gitops-app
-        image: nginx:1.25
+        image: acrgitopsyanis.azurecr.io/gitops-app:26bc2844fe39e2e1e49d70d7ab2ed73d972397c7
         ports:
         - containerPort: 80
         resources:
