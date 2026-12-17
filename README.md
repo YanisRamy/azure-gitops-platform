@@ -1,6 +1,6 @@
 # Azure GitOps Platform
 
-Production-grade cloud platform deployed on Azure, built from scratch using modern DevOps practices: Infrastructure as Code, GitOps, full-stack observability, and chaos engineering.
+Cloud platform deployed on Azure, built from scratch using modern DevOps practices: Infrastructure as Code, GitOps, full-stack observability, and chaos engineering.
 
 
 ## Architecture
